@@ -1,0 +1,125 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap");
+
+body {
+  margin: 0;
+  background: #f9fffc; /* pure soft mint white */
+  font-family: "Poppins", sans-serif;
+  color: #1f2e28;
+  line-height: 1.7;
+}
+
+/* Center Container */
+.wrapper {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Elegant Header */
+.header {
+  text-align: center;
+  padding: 90px 20px;
+  margin-top: 20px;
+
+  /* Soft luxury gradient */
+  background: linear-gradient(145deg, #c9ffe8, #a6f5d3, #90e9c2);
+  border-radius: 18px;
+
+  /* Soft shadow for elegance */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+.header h1 {
+  font-size: 50px;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #0f3f2e;
+  letter-spacing: -1px;
+}
+
+.header p {
+  font-size: 20px;
+  color: #2d5747;
+  opacity: 0.9;
+}
+
+/* Section Styling */
+.section {
+  margin-top: 60px;
+  padding: 20px 10px;
+}
+
+/* Elegant titles */
+.section h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #165e46;
+  font-weight: 600;
+  position: relative;
+}
+
+/* Mint underline effect */
+.section h2::after {
+  content: "";
+  position: absolute;
+  width: 60px;
+  height: 4px;
+  background: #82f2c9;
+  bottom: -5px;
+  left: 0;
+  border-radius: 2px;
+}
+
+.section p,
+.section ul {
+  font-size: 17.5px;
+  color: #1f2e28;
+}
+
+/* List styling */
+.section ul {
+  padding-left: 20px;
+}
+
+.section ul li {
+  margin-bottom: 10px;
+}
+
+/* Elegant skill pills */
+.skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 15px;
+}
+
+.skills span {
+  background: #eafff6;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-size: 16px;
+
+  /* smooth outline */
+  border: 1.5px solid #b9f5df;
+  color: #107350;
+
+  /* subtle drop shadow */
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+
+  /* animation */
+  transition: 0.25s ease;
+}
+
+.skills span:hover {
+  background: #c9ffe8;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 40px;
+  margin-top: 60px;
+  color: #4f7266;
+}
